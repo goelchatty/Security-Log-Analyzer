@@ -1,0 +1,24 @@
+May 01 07:11:24 server sshd[1001]: Failed password for root from 192.168.1.5 port 22 ssh2
+May 01 07:11:41 server sshd[1002]: Failed password for admin from 192.168.1.5 port 22 ssh2
+May 01 07:12:03 server sshd[1003]: Accepted password for analyst from 10.0.0.2 port 22 ssh2
+May 01 07:12:15 server sshd[1004]: Failed password for guest from 172.16.0.3 port 22 ssh2
+
+May 02 08:03:10 server sshd[1005]: Failed password for root from 203.0.113.10 port 22 ssh2
+May 02 08:03:25 server sshd[1006]: Failed password for root from 203.0.113.10 port 22 ssh2
+May 02 08:03:39 server sshd[1007]: Failed password for admin from 203.0.113.10 port 22 ssh2
+May 02 08:04:02 server sshd[1008]: Failed password for root from 203.0.113.10 port 22 ssh2
+
+May 03 09:15:44 server sshd[1009]: Accepted password for developer from 10.10.0.5 port 22 ssh2
+May 03 09:16:01 server sshd[1010]: Failed password for guest from 198.51.100.8 port 22 ssh2
+May 03 09:16:18 server sshd[1011]: Failed password for guest from 198.51.100.8 port 22 ssh2
+May 03 09:16:40 server sshd[1012]: Failed password for root from 198.51.100.8 port 22 ssh2
+
+May 04 10:02:11 server sshd[1013]: Accepted password for security from 10.0.0.8 port 22 ssh2
+May 04 10:03:04 server sshd[1014]: Failed password for admin from 45.67.89.12 port 22 ssh2
+May 04 10:03:29 server sshd[1015]: Failed password for admin from 45.67.89.12 port 22 ssh2
+May 04 10:03:51 server sshd[1016]: Failed password for root from 45.67.89.12 port 22 ssh2
+
+May 05 11:21:13 server sshd[1017]: Accepted password for ubuntu from 10.0.0.15 port 22 ssh2
+May 05 11:22:07 server sshd[1018]: Failed password for test from 185.220.101.4 port 22 ssh2
+May 05 11:22:29 server sshd[1019]: Failed password for root from 185.220.101.4 port 22 ssh2
+May 05 11:22:51 server sshd[1020]: Failed password for root from 185.220.101.4 port 22 ssh2
